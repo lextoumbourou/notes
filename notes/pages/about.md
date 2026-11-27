@@ -1,7 +1,7 @@
 ---
 title: About
 date: 2021-05-27 00:00
-modified: 2026-10-10 15:30
+modified: 2026-11-27 12:43
 ---
 
 Hi, I'm Lex Toumbourou. I'm a machine learning engineer and software developer based in Brisbane, Australia, currently a Staff MLE at Canva. These are my working notes that I've been collecting over the last decade+ using the Zettelkasten method.
@@ -30,7 +30,6 @@ The main social media I'm active on is:
 * [Hacker News](https://news.ycombinator.com/user?id=lexandstuff)
 * [Bluesky](https://bsky.app/profile/notesbylex.com)
 * [Mastodon](https://fedi.notesbylex.com/@lex)
-* Email: [lextoumbourou@gmail.com](mailto:lextoumbourou@gmail.com)
 
 And previously have been active on:
 

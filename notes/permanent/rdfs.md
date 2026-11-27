@@ -1,7 +1,7 @@
 ---
 title: RDFS
 date: 2025-08-23 00:00
-modified: 2025-08-23 00:00
+modified: 2026-11-27 12:43
 status: draft
 aliases:
 - RDF Schema
@@ -40,7 +40,7 @@ RDFS uses prefixes to make URIs more readable and leverages existing ontologies.
 
 ex:lex rdfs:type foaf:Person .
 ex:lex foaf:name "Lex Toumbourou"
-ex:lex foaf:mbox <mailto:lextoumbourou@gmail.com>
+ex:lex foaf:mbox <mailto:lex@example.org>
 ```
 
 ## Properties and Relationships
